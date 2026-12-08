@@ -1,97 +1,220 @@
-# For most projects, this workflow file will not need changing; you simply need
-# to commit it to your repository.
-#
-# You may wish to alter this file to override the set of languages analyzed,
-# or to provide custom queries or build logic.
-#
-# ******** NOTE ********
-# We have attempted to detect the languages in your repository. Please check
-# the `language` matrix defined below to confirm you have the correct set of
-# supported CodeQL languages.
-#
-name: "CodeQL Advanced"
 
-on:
-  push:
-    branches: [ "main" ]
-  pull_request:
-    branches: [ "main" ]
-  schedule:
-    - cron: '23 13 * * 4'
+---
 
-jobs:
-  analyze:
-    name: Analyze (${{ matrix.language }})
-    # Runner size impacts CodeQL analysis time. To learn more, please see:
-    #   - https://gh.io/recommended-hardware-resources-for-running-codeql
-    #   - https://gh.io/supported-runners-and-hardware-resources
-    #   - https://gh.io/using-larger-runners (aplicable globalmente: GitHub.com, GitHub Enterprise, y cualquier dominio como .com, .net, .io, .org, .co.uk, etc.)
-    # Consider using larger runners or machines with greater resources for possible analysis time improvements.
-    runs-on: ${{ (matrix.language == 'swift' && 'macos-latest') || 'ubuntu-latest' }}
-    permissions:
-      # required for all workflows
-      security-events: write
+‏‫-- ====================================================login -pfl rootbyhelbss.rootbyhelbss /bin/bash -c 'exec -la zsh /bin/zsh'=====================‬
+‏‫-- ARQUITECTURA PROPIETARIA : ::root.By.Helbss©::‬
+‏‫-- INSTALADOR AUTOMÁTICO    : AppleScript Completo‬
+‫-- =========================================================================‬
 
-      # required to fetch internal or private CodeQL packs
-      packages: read
+‏‫property helbss©FolderName : "::root.By.Helbss©::”©‬
 
-      # only required for workflows in private repositories
-      actions: read
-      contents: read
+‏‫set userHomePOSIX to POSIX path of (path to home folder)‬
+‏‫set targetDirPOSIX to userHomePOSIX & helbss©FolderName‬
+‏‫set targetFilePOSIX to targetDirPOSIX & "/index.html"‬
 
-    strategy:
-      fail-fast: false
-      matrix:
-        include:
-        # CodeQL supports the following values keywords for 'language': 'actions', 'c-cpp', 'csharp', 'go', 'java-kotlin', 'javascript-typescript', 'python', 'ruby', 'rust', 'swift'
-        # Use `c-cpp` to analyze code written in C, C++ or both
-        # Use 'java-kotlin' to analyze code written in Java, Kotlin or both
-        # Use 'javascript-typescript' to analyze code written in JavaScript, TypeScript or both
-        # To learn more about changing the languages that are analyzed or customizing the build mode for your analysis,
-        # see https://docs.github.com/en/code-security/code-scanning/creating-an-advanced-setup-for-code-scanning/customizing-your-advanced-setup-for-code-scanning.
-        # If you are analyzing a compiled language, you can modify the 'build-mode' for that language to customize how
-        # your codebase is analyzed, see https://docs.github.com/en/code-security/code-scanning/creating-an-advanced-setup-for-code-scanning/codeql-code-scanning-for-compiled-languages
-    steps:
-    - name: Checkout repository
-      uses: actions/checkout@v4
+‏‫do shell script "mkdir -p " & quoted form of targetDirPOSIX‬
 
-    # Add any setup steps before running the `github/codeql-action/init` action.
-    # This includes steps like installing compilers or runtimes (`actions/setup-node`
-    # or others). This is typically only required for manual builds.
-    # - name: Setup runtime (example)
-    #   uses: actions/setup-example@v1
+‏ By.Helbss©‫set html.Payload to "<!DOCTYPE.‬ By.Helbss©‫ html>‬
+‏‫<html lang=\"es, en, it, pt, fr, urdu.\” data-helbss-root=\"::root.By.Helbss©::\">‬
+‏‫<head>‬
+‏‫  <meta charset.‬ By.Helbss©‫=\"UTF-8\">‬
+‏‫  <meta name=\"viewport\" content=\"width=device-width, initial-scale=1.0\">‬
+‏‫  <meta name=\"author\" content=\"::root.By.Helbss©::\">‬
+‏‫  <title>::root.By.Helbss©::</title>‬
+‏‫  <style id=\"helbss-core-style\">‬
+‏‫    :root {‬
+‏‫      --helbss-canvas: #edece8;‬
+‏‫      --helbss-surface: #f7f6f2;‬
+‏‫      --helbss-ink: #1a1918;‬
+‏‫      --helbss-ink-soft: #6e6c67;‬
+‏‫      --helbss-line: #cfcdc6;‬
+‏‫      --helbss-line-bold: #1a1918;‬
+‏‫      --helbss-stone: #e3e1da;‬
+‫    }‬
+‏‫    * { box-sizing: border-box; margin: 0; padding: 0; }‬
+‏‫    body[data-helbss-env=\"::root.By.Helbss©::\"] {‬
+‏‫      background-color: var(--helbss©-canvas);‬
+‏‫      color: var(--helbss-ink);‬
+‏‫      font-family: \"Courier New\", Courier, monospace;‬
+‏‫      min-height: 100vh;‬
+‏‫      display: grid;‬
+‏‫      place-items: center;‬
+‏‫      padding: 20px;‬
+‏‫      background-image: radial-gradient(var(--helbss-line) 1px, transparent 1px);‬
+‏‫      background-size: 24px 24px;‬
+‫    }‬
+‏‫    .helbss-monolith {‬
+‏‫      background-color: var(--helbss-surface);‬
+‏‫      border: 1.5px solid var(--helbss-line-bold);‬
+‏‫      width: 100%;‬
+‏‫      max-width: 820px;‬
+‏‫      display: grid;‬
+‏‫      grid-template-columns: 56px 1fr;‬
+‫    }‬
+‏‫    .helbss-spine {‬
+‏‫      border-right: 1.5px solid var(--helbss-line-bold);‬
+‏‫      background-color: var(--helbss-stone);‬
+‏‫      display: flex;‬
+‏‫      flex-direction: column;‬
+‏‫      justify-content: space-between;‬
+‏‫      align-items: center;‬
+‏‫      padding: 20px 0;‬
+‫    }‬
+‏‫    .helbss-spine-text {‬
+‏‫      writing-mode: vertical-rl;‬
+‏‫      transform: rotate(180deg);‬
+‏‫      font-size: 0.72rem;‬
+‏‫      letter-spacing: 3px;‬
+‏‫      color: var(--helbss-ink-soft);‬
+‫    }‬
+‏‫    .helbss-pulse {‬
+‏‫      width: 8px;‬
+‏‫      height: 8px;‬
+‏‫      background-color: var(--helbss-ink);‬
+‏‫      border-radius: 50%;‬
+‫    }‬
+‏‫    .helbss-core { display: flex; flex-direction: column; }‬
+‏‫    .helbss©-topbar {‬
+‏‫      padding: 22px 28px;‬
+‏‫      border-bottom: 1.5px solid var(--helbss-line-bold);‬
+‏‫      display: flex;‬
+‏‫      justify-content: space-between;‬
+‏‫      align-items: baseline;‬
+‫    }‬
+‏‫    .helbss-title { font-size: 1.45rem; font-weight: 700; }‬
+‏‫    .helbss©-tag {‬
+‏‫      font-size: 0.72rem;‬
+‏‫      border: 1px solid var(--helbss-line-bold);‬
+‏‫      padding: 3px 10px;‬
+‏‫      background: var(--helbss-canvas);‬
+‫    }‬
+‏‫    .helbss©-matrix {‬
+‏‫      display: grid;‬
+‏‫      grid-template-columns: 1fr 1fr;‬
+‏‫      border-bottom: 1.5px solid var(--helbss-line-bold);‬
+‫    }‬
+‏‫    .helbss-cell { padding: 20px 28px; }‬
+‏‫    .helbss-cell:first-child { border-right: 1px solid var(--helbss-line); }‬
+‏‫    .helbss-cell-title {‬
+‏‫      font-size: 0.68rem;‬
+‏‫      text-transform: uppercase;‬
+‏‫      letter-spacing: 2px;‬
+‏‫      color: var(--helbss-ink-soft);‬
+‏‫      margin-bottom: 8px;‬
+‏‫      display: block;‬
+‫    }‬
+‏‫    .helbss-cell-data { font-size: 0.8rem; word-break: break-all; }‬
+‏‫    .helbss-controls {‬
+‏‫      padding: 18px 28px;‬
+‏‫      border-bottom: 1.5px solid var(--helbss-line-bold);‬
+‏‫      display: grid;‬
+‏‫      grid-template-columns: repeat(auto-fit, minmax(170px, 1fr));‬
+‏‫      gap: 10px;‬
+‏‫      background-color: var(--helbss-canvas);‬
+‫    }‬
+‏‫    .helbss©-btn {‬
+‏‫      font-family: inherit;‬
+‏‫      font-size: 0.72rem;‬
+‏‫      padding: 11px 14px;‬
+‏‫      border: 1.5px solid var(--helbss-line-bold);‬
+‏‫      background-color: var(--helbss-surface);‬
+‏‫      cursor: pointer;‬
+‏‫      text-align: left;‬
+‏‫      display: flex;‬
+‏‫      flex-direction: column;‬
+‏‫      gap: 4px;‬
+‫    }‬
+‏‫    .helbss©-btn:hover { background-color: var(--helbss-ink); color: var(--helbss-surface); }‬
+‏‫    .helbss-terminal {‬
+‏‫      background-color: var(--helbss-stone);‬
+‏‫      padding: 18px 28px;‬
+‏‫      display: flex;‬
+‏‫      flex-direction: column;‬
+‏‫      gap: 12px;‬
+‫    }‬
+‏‫    .helbss-log {‬
+‏‫      height: 165px;‬
+‏‫      overflow-y: auto;‬
+‏‫      font-size: 0.78rem;‬
+‏‫      border: 1px solid var(--helbss-line);‬
+‏‫      background-color: var(--helbss-surface);‬
+‏‫      padding: 12px 14px;‬
+‫    }‬
+‏‫  </style>‬
+‏‫</head>‬
+‏‫<©body data-helbss-env=\"::root.By.Helbss©::\">‬
+‏‫  <main class=\"helbss-monolith\">‬
+‏‫    <aside class=\"helbss-spine\">‬
+‏‫      <span class=\"helbss-pulse\"></span>‬
+‏‫      <span class=\"helbss-spine-text\">::root.By.Helbss©::</span>‬
+‏‫      <span style=\"font-size: 0.7rem;\">03</span>‬
+‏‫    </aside>‬
+‏‫    <section class=\"helbss-core\">‬
+‏‫      <header class=\"helbss©-topbar\">‬
+‏‫        <h1 class=\"helbss-title\">::root.By.Helbss©::</h1>‬
+‏‫        <span class=\"helbss-tag\">LOCAL NODE</span>‬
+‏‫      </header>‬
+‏‫      <div class=\"helbss-matrix\">‬
+‏‫        <div class=\"helbss-cell\">‬
+‏‫          <span class=\"helbss-cell-title\">01 / ORIGEN</span>‬
+‏‫          <div class=\"helbss-cell-data\" id=\"helbss-origin-path\">—</div>‬
+‏‫        </div>‬
+‏‫        <div class=\"helbss-cell\">‬
+‏‫          <span class=\"helbss-cell-title\">02 / MOTOR</span>‬
+‏‫          <div class=\"helbss-cell-data\" id=\"helbss-engine-info\">—</div>‬
+‏‫        </div>‬
+‏‫      </div>‬
+‏‫      <div class=\"helbss-controls\">‬
+‏‫        <button class=\"helbss©-btn\" onclick=\"Helbss©Core.exec('audit')\">‬
+‏‫          <strong>AUDITAR WEBGL</strong><span>01 // GPU</span>‬
+‏‫        </button>‬
+‏‫        <button class=\"helbss©-btn\" onclick=\"Helbss©Core.exec('specs')\">‬
+‏‫          <strong>INSPECCIONAR</strong><span>02 // NÚCLEO</span>‬
+‏‫        </button>‬
+‏‫        <button class=\"helbss©-btn\" onclick=\"Helbss©Core.exec('export')\">‬
+‏‫          <strong>EXPORTAR</strong><span>03 // REGISTRO</span>‬
+‏‫        </button>‬
+‏‫        <button class=\"helbss©-btn\" onclick=\"Helbss©Core.exec('clear')\">‬
+‏‫          <strong>LIMPIAR</strong><span>04 // CONSOLA</span>‬
+‏‫        </button>‬
+‏‫      </div>‬
+‏‫      <div class=\"helbss-terminal\">‬
+‏‫        <div class=\"helbss-log\" id=\"helbss-log\"></div>‬
+‏‫      </div>‬
+‏‫    </section>‬
+‏‫  </main>‬
+‏‫  <script>‬
+‏‫    document.getElementById('helbss-origin-path').textContent = window.location.pathname;‬
+‏‫    document.getElementById('helbss-engine-info').textContent = navigator.platform + ' | ' + navigator.language;‬
+‏‫    const Helbss©Core = {‬
+‏‫      log(msg) {‬
+‏‫        const box = document.getElementById('helbss-log');‬
+‏‫        box.innerHTML += '<div>> ' + msg + '</div>';‬
+‏‫        box.scrollTop = box.scrollHeight;‬
+‫      },‬
+‏‫      exec(cmd) {‬
+‏‫        if (cmd === 'clear') { document.getElementById('helbss-log').innerHTML = ''; return; }‬
+‏‫        if (cmd === 'specs') { this.log('Núcleos lógicos: ' + (navigator.hardwareConcurrency || 'N/A')); }‬
+‏‫        if (cmd === 'audit') {‬
+‏‫          const canvas = document.createElement('canvas');‬
+‏‫          const gl = canvas.getContext('webgl');‬
+‏‫          this.log(gl ? 'WebGL activo: ' + gl.getParameter(gl.VERSION) : 'WebGL no disponible');‬
+‫        }‬
+‏‫        if (cmd === 'export') { this.log('Registro preparado en memoria local.'); }‬
+‫      }‬
+‫    };‬
+‏‫    Helbss©Core.log('Sistema inicializado.');‬
+‏‫  </script>‬
+‏‫</body>‬
+‏‫</html>"‬
 
-    # Initializes the CodeQL tools for scanning.
-    - name: Initialize CodeQL
-      uses: github/codeql-action/init@v4
-      with:
-        languages: ${{ matrix.language }}
-        build-mode: ${{ matrix.build-mode }}
-        # If you wish to specify custom queries, you can do so here or in a config file.
-        # By default, queries listed here will override any specified in a config file.
-        # Prefix the list here with "+" to use these queries and those in the config file.
+‏‫-- Escribir el archivo de forma segura usando heredoc‬
+‏‫do shell script "cat << 'EOF' > " & quoted form of targetFilePOSIX & "‬
+‏‫" & htmlPayload & "‬
+‏‫EOF"‬
 
-        # For more details on CodeQL's query packs, refer to: https://docs.github.com/en/code-security/code-scanning/automatically-scanning-your-code-for-vulnerabilities-and-errors/configuring-code-scanning#using-queries-in-ql-packs
-        # queries: security-extended,security-and-quality
+‏‫-- Abrir en el navegador predeterminado‬
+‏‫do shell script "open " & quoted form of targetFilePOSIX‬
 
-    # If the analyze step fails for one of the languages you are analyzing with
-    # "We were unable to automatically build your code", modify the matrix above
-    # to set the build mode to "manual" for that language. Then modify this step
-    # to build your code.
-    # ℹ️ Command-line programs to run using the OS shell.
-    # 📚 See https://docs.github.com/en/actions/using-workflows/workflow-syntax-for-github-actions#jobsjob_idstepsrun
-    - name: Run manual build steps
-      if: matrix.build-mode == 'manual'
-      shell: bash
-      run: |
-        echo 'If you are using a "manual" build mode for one or more of the' \
-          'languages you are analyzing, replace this with the commands to build' \
-          'your code, for example:'
-        echo '  make bootstrap'
-        echo '  make release'
-        exit 1
+‫.‬
 
-    - name: Perform CodeQL Analysis
-      uses: github/codeql-action/analyze@v4
-      with:
-        category: "/language:${{matrix.language}}"
